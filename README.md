@@ -283,12 +283,12 @@ MySQL
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=anshupriya0510&show_icons=true&hide_border=true&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=anshupriya0510&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
     height="170"
     alt="GitHub Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshupriya0510&layout=compact&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshupriya0510&layout=compact&theme=github_dark&hide_border=true"
     height="170"
     alt="Top Languages"
   />
@@ -296,7 +296,7 @@ MySQL
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=anshupriya0510&hide_border=true"
+    src="https://streak-stats.demolab.com?user=anshupriya0510&theme=github-dark-blue&hide_border=true"
     height="170"
     alt="GitHub Streak"
   />
@@ -310,7 +310,7 @@ I regularly practice **Data Structures and Algorithms using Java** to strengthen
 
 <p align="center">
   <img
-    src="https://leetcard.jacoblin.cool/anshu_priya05?theme=light&font=baloo&ext=heatmap"
+    src="https://leetcard.jacoblin.cool/anshu_priya05?theme=dark&font=baloo&ext=heatmap"
     alt="LeetCode Stats"
   />
 </p>
