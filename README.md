@@ -4,7 +4,7 @@
 
 I build, deploy, automate, and monitor applications with a focus on **Cloud Infrastructure, DevOps, CI/CD, Containerization, Kubernetes, and Observability**.
 
-My goal is to build reliable and scalable systems by taking applications through the complete deployment lifecycle:
+My approach is to take applications through the complete deployment lifecycle:
 
 **Source Code → Containerization → CI/CD → Cloud Infrastructure → Kubernetes → Monitoring**
 
@@ -13,14 +13,15 @@ My goal is to build reliable and scalable systems by taking applications through
 ## 🚀 About Me
 
 * ☁️ Focused on **Cloud & DevOps Engineering**
-* ⚙️ Hands-on experience with **AWS, Docker, Kubernetes, CI/CD, Linux, and Git**
+* ⚙️ Hands-on with **AWS, Docker, Kubernetes, CI/CD, Linux, and Git**
 * 🔄 Building automated deployment pipelines using **GitHub Actions and Jenkins**
 * 🏗️ Working with cloud infrastructure and **Infrastructure as Code**
-* 📊 Learning and implementing **Monitoring & Observability** with Prometheus and Grafana
+* 📊 Implementing monitoring and observability using **Prometheus and Grafana**
+* ☸️ Deploying containerized applications using **Kubernetes and K3s**
 * 💻 Strong programming foundation in **Java and JavaScript**
-* 🌐 Experience building applications using the **MERN stack**
-* 🧩 Solved **200+ coding problems on LeetCode using Java**
-* 🎯 Currently focused on improving my skills in **DevOps, SRE, Cloud Architecture, Kubernetes, and Automation**
+* 🌐 Experience building applications using the **MERN Stack**
+* 🧩 Regularly practicing **Data Structures and Algorithms using Java**
+* 🎯 Currently strengthening my skills in **DevOps, SRE, Cloud Architecture, Kubernetes, and Automation**
 
 ---
 
@@ -32,9 +33,11 @@ My goal is to build reliable and scalable systems by taking applications through
 ![EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge\&logo=amazonec2\&logoColor=white)
 ![RDS](https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge\&logo=amazonrds\&logoColor=white)
 ![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge\&logo=amazons3\&logoColor=white)
-![Route53](https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge\&logo=amazonroute53\&logoColor=white)
+![Route53](https://img.shields.io/badge/Amazon_Route_53-8C4FFF?style=for-the-badge\&logo=amazonroute53\&logoColor=white)
 
 **AWS:** EC2 • VPC • RDS • S3 • IAM • Route 53 • Load Balancer • Auto Scaling • Security Groups • NAT Gateway
+
+---
 
 ### ⚙️ DevOps & CI/CD
 
@@ -46,19 +49,26 @@ My goal is to build reliable and scalable systems by taking applications through
 
 **Tools:** Git • GitHub • Docker • Docker Compose • Jenkins • GitHub Actions • Docker Hub • Linux • Bash • Nginx
 
+---
+
 ### ☸️ Containers & Orchestration
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
 ![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge\&logo=k3s\&logoColor=black)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge\&logo=traefikproxy\&logoColor=white)
 
 **Kubernetes:** Deployments • Services • Ingress • ConfigMaps • Health Checks • Rolling Deployments • K3s • Traefik
+
+---
 
 ### 🏗️ Infrastructure as Code & Automation
 
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge\&logo=terraform\&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge\&logo=ansible\&logoColor=white)
 
-**Tools:** Terraform • Ansible • AWS Infrastructure • Infrastructure Automation
+**Tools:** Terraform • Ansible • Infrastructure Automation • AWS Infrastructure
+
+---
 
 ### 📊 Monitoring & Observability
 
@@ -67,12 +77,15 @@ My goal is to build reliable and scalable systems by taking applications through
 
 **Tools:** Prometheus • Grafana • kube-state-metrics • Grafana Alerting • Application Health Monitoring
 
+---
+
 ### 💻 Programming & Development
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
 
 **Languages:** Java • JavaScript • SQL • HTML • CSS
@@ -90,17 +103,17 @@ My goal is to build reliable and scalable systems by taking applications through
 ### Key Highlights
 
 * Containerized frontend and backend using **Docker**
-* Automated builds and deployments using **GitHub Actions**
+* Automated build and deployment using **GitHub Actions**
 * Used **Docker Hub** for container image management
 * Implemented **Git commit SHA-based image versioning**
 * Deployed application workloads on **K3s Kubernetes**
-* Used **Kubernetes rolling deployments**
+* Implemented **Kubernetes rolling deployments**
 * Configured **Traefik Ingress** for application routing
-* Hosted the infrastructure on **AWS EC2**
+* Hosted infrastructure on **AWS EC2**
 * Configured DNS using **Route 53**
-* Implemented application monitoring with **Prometheus and Grafana**
+* Implemented monitoring using **Prometheus and Grafana**
 * Added backend health monitoring and **Grafana alerting**
-* Used a **self-hosted GitHub Actions runner** for deployment
+* Used a **self-hosted GitHub Actions runner**
 
 **Tech Stack:** Docker • GitHub Actions • Docker Hub • AWS EC2 • K3s • Kubernetes • Traefik • Route 53 • Prometheus • Grafana
 
@@ -114,7 +127,18 @@ My goal is to build reliable and scalable systems by taking applications through
 
 ### Architecture
 
-**Internet → Application Load Balancer → EC2 → RDS**
+```text
+Internet
+   │
+   ▼
+Application Load Balancer
+   │
+   ▼
+EC2 Application Layer
+   │
+   ▼
+Amazon RDS
+```
 
 ### Key Components
 
@@ -141,7 +165,19 @@ My goal is to build reliable and scalable systems by taking applications through
 
 ### Migration Workflow
 
-**Local VM → OVA → Amazon S3 → VM Import/Export → AMI → EC2**
+```text
+Local VM
+   ↓
+OVA Export
+   ↓
+Amazon S3
+   ↓
+VM Import/Export
+   ↓
+AMI
+   ↓
+EC2
+```
 
 ### Key Technologies
 
@@ -163,7 +199,17 @@ My goal is to build reliable and scalable systems by taking applications through
 
 ### Architecture
 
-**User → EC2 (Apache + PHP + WordPress) → RDS MySQL**
+```text
+User
+ │
+ ▼
+EC2
+Apache + PHP + WordPress
+ │
+ ▼
+Amazon RDS
+MySQL
+```
 
 ### Key Highlights
 
@@ -180,77 +226,100 @@ My goal is to build reliable and scalable systems by taking applications through
 
 ---
 
-# 🔄 My DevOps Workflow
+# 🔄 DevOps Workflow
 
 ```text
-                 ┌──────────────────┐
-                 │   Source Code    │
-                 │     GitHub       │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │     CI/CD        │
-                 │ GitHub Actions   │
-                 │    / Jenkins     │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │     Docker       │
-                 │ Build & Version  │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │   Docker Hub     │
-                 │ Container Images │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │    Kubernetes    │
-                 │      / K3s       │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │    AWS Cloud     │
-                 │      EC2        │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │   Monitoring     │
-                 │ Prometheus +     │
-                 │     Grafana      │
-                 └──────────────────┘
+                  ┌─────────────────┐
+                  │    Developer    │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │     GitHub      │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │      CI/CD      │
+                  │ GitHub Actions  │
+                  │    / Jenkins    │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │     Docker      │
+                  │ Build & Version │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │   Docker Hub    │
+                  │ Container Image │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │   Kubernetes    │
+                  │      / K3s      │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │    AWS Cloud    │
+                  │      EC2        │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │   Monitoring    │
+                  │ Prometheus +    │
+                  │    Grafana      │
+                  └─────────────────┘
 ```
 
 ---
 
-# 📊 GitHub Activity
+# 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anshupriya0510&show_icons=true&theme=default&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshupriya0510&layout=compact&hide_border=true" height="165"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=anshupriya0510&show_icons=true&hide_border=true&rank_icon=github"
+    height="170"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshupriya0510&layout=compact&hide_border=true"
+    height="170"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anshupriya0510&hide_border=true" height="165"/>
+  <img
+    src="https://streak-stats.demolab.com?user=anshupriya0510&hide_border=true"
+    height="170"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
 
-# 🧩 Problem Solving
+# 🧩 LeetCode & Problem Solving
 
-I regularly practice Data Structures and Algorithms using **Java**.
+I regularly practice **Data Structures and Algorithms using Java** to strengthen my problem-solving and programming fundamentals.
 
-* **200+ LeetCode problems solved**
-* Primary language: **Java**
-* Focus areas: Data Structures • Algorithms • Problem Solving
+<p align="center">
+  <img
+    src="https://leetcard.jacoblin.cool/anshu_priya05?theme=light&font=baloo&ext=heatmap"
+    alt="LeetCode Stats"
+  />
+</p>
 
-🔗 [View my LeetCode profile](https://leetcode.com/u/anshu_priya05/)
+<p align="center">
+  <a href="https://leetcode.com/u/anshu_priya05/">
+    View my LeetCode Profile →
+  </a>
+</p>
 
 ---
 
@@ -261,12 +330,33 @@ I'm currently strengthening my knowledge in:
 * Advanced Kubernetes
 * AWS Cloud Architecture
 * Terraform & Infrastructure as Code
-* CI/CD automation
+* CI/CD Automation
 * DevSecOps
 * Monitoring & Observability
 * Linux & System Administration
 * Site Reliability Engineering
-* Cloud-native application deployment
+* Cloud-native Application Deployment
+* Infrastructure Automation
+
+---
+
+# 📈 Engineering Focus
+
+```text
+Cloud Infrastructure
+        +
+Containerization
+        +
+CI/CD Automation
+        +
+Kubernetes
+        +
+Infrastructure as Code
+        +
+Monitoring & Observability
+        =
+Reliable Cloud-Native Systems
+```
 
 ---
 
@@ -276,12 +366,18 @@ I'm interested in opportunities related to:
 
 **DevOps • SRE • Cloud Engineering • Infrastructure • Platform Engineering • Software Engineering**
 
-### Connect with me
-
-* 💼 [LinkedIn](https://www.linkedin.com/in/anshupriya-engineer/)
-* 💻 [GitHub](https://github.com/anshupriya0510)
-* 🧩 [LeetCode](https://leetcode.com/u/anshu_priya05/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/anshupriya-engineer/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/anshupriya0510">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://leetcode.com/u/anshu_priya05/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
 
 ---
 
-### Building reliable systems, automating deployments, and continuously learning. 🚀
+### Building reliable systems, automating deployments, and continuously learning.
